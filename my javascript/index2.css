@@ -1,0 +1,36 @@
+ body{
+        background-image:url(caption.jpg) ;
+        text-align: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+ .incre{
+        background-color: #2C2891;
+        padding: 8px;
+        color: white;
+        width: 12%;
+    }
+  .save{
+        background-color: #1C7947;
+        padding: 8px;
+        color: white;
+        width: 12%;
+    }
+    .container{
+        background-color: white;
+        max-width: 80%;
+        margin: auto;
+        border: 3px solid black;
+        border-radius: 10px;
+    }
+    button{
+    border: 1px solid black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    }
